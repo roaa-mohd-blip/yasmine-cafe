@@ -1,0 +1,311 @@
+/* Colors (CSS variables) */
+:root {
+    --bg: #fbf5f6;
+    --green: #5a2333;
+    /* main color */
+    --copper: #b4536a;
+    /* buttons */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background: var(--bg);
+    line-height: 1.6;
+}
+
+/* Header with Flexbox */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem 6%;
+    background: var(--green);
+}
+
+.logo,
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#menu-btn {
+    display: none;
+    /* shows only on mobile */
+}
+
+/* Content */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem 6%;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+.hero {
+    background: var(--green);
+    color: white;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    border-radius: 200px 200px 16px 16px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.3rem;
+    background: var(--copper);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Cards with CSS Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--green);
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    #menu-btn {
+        display: block;
+        padding: 0.4rem 1rem;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.8rem;
+        margin-top: 1rem;
+    }
+}
+
+/* Drinks filter */
+.filters {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Contact form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 500px;
+}
+
+input,
+textarea {
+    font: inherit;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Keep the footer at the bottom */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+}
+
+/* Extra style */
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: var(--green);
+}
+
+.card {
+    border-bottom: 4px solid var(--copper);
+    box-shadow: 0 4px 12px rgba(90, 35, 51, 0.12);
+}
+
+.button:hover {
+    filter: brightness(1.15);
+}
+
+/* Menu images */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+}
+
+/* Colors that match the background photo */
+:root {
+    --bg: #f5f6f4;
+    /* wall white */
+    --green: #1f5c63;
+    /* chair teal */
+    --copper: #93653b;
+    /* counter wood */
+}
+
+.hero {
+    background: linear-gradient(rgba(15, 55, 60, 0.6), rgba(15, 55, 60, 0.6)),
+        url("images/coffee shop interior.jpg") center 60% / cover;
+    padding: 7rem 1.5rem;
+}
+
+.card {
+    box-shadow: 0 4px 12px rgba(31, 92, 99, 0.12);
+}
+
+/* Map */
+.map {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 12px;
+    margin-top: 1rem;
+}
+
+/* Selected filter button */
+.filters .active {
+    background: var(--green);
+}
+
+/* Opening hours box */
+.hours {
+    background: var(--green);
+    color: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.hours h2 {
+    color: white;
+}
+
+.hours ul {
+    list-style: none;
+    max-width: 450px;
+    margin: 1rem auto 0;
+}
+
+.hours li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.35);
+}
+
+.hours strong {
+    color: #f3d9b1;
+}
+
+/* Footer contact info */
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+footer a {
+    color: #f3d9b1;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Social media links */
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.social a {
+    border: 1px solid #f3d9b1;
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background: #f3d9b1;
+    color: var(--green);
+    text-decoration: none;
+}

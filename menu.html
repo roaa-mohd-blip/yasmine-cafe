@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinks Menu | Yasmine Café</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">☕ Yasmine Café</a>
+        <button type="button" id="menu-btn" aria-controls="nav" aria-expanded="false">Menu</button>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" aria-current="page">Drinks Menu</a></li>
+                <li><a href="desserts.html">Desserts</a></li>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Drinks menu</h1>
+
+            <div class="filters">
+                <button type="button" class="button active" data-filter="all">All</button>
+                <button type="button" class="button active" data-filter="hot">Hot</button>
+                <button type="button" class="button active" data-filter="cold">Cold</button>
+            </div>
+
+            <div class="grid">
+                <article class="card" data-type="cold">
+                    <img src="images/water.jpg" alt="Water">
+                    <h3>Water</h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="hot">
+                    <img src="images/espresso.jpg" alt="Espresso">
+                    <h3>Espresso</h3>
+                    <p>$2</p>
+                </article>
+                <article class="card" data-type="hot">
+                    <img src="images/tea.jpg" alt="Espresso">
+                    <h3>Tea</h3>
+                    <p>$2</p>
+                </article>
+                <article class="card" data-type="hot">
+                    <img src="images/latte.jpg" alt="Latte">
+                    <h3>Latte</h3>
+                    <p>$4</p>
+                </article>
+                <article class="card" data-type="hot">
+                    <img src="images/arabic.jpg" alt="Arabic coffee">
+                    <h3>Arabic Coffee</h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="hot">
+                    <img src="images/cappuccino.jpg" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>$4</p>
+                </article>
+
+
+                <article class="card" data-type="cold">
+                    <img src="images/mocha.jpg" alt="Iced mocha">
+                    <h3>Iced Mocha</h3>
+                    <p>$5</p>
+                </article>
+                <article class="card" data-type="cold">
+                    <img src="images/lemonade.jpg" alt="Mint lemonade">
+                    <h3>Mint Lemonade</h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="cold">
+                    <img src="images/ice cream.jpg" alt="Ice cream">
+                    <h3>Ice cream</h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="cold">
+                    <img src="images/Orange Juice.jpg" alt="Orange Juice ">
+                    <h3>Orange Juice </h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="cold">
+                    <img src="images/Strawberry Juice.jpg" alt="Strawberry Juice ">
+                    <h3>Strawberry Juice</h3>
+                    <p>$3</p>
+                </article>
+                <article class="card" data-type="cold">
+                    <img src="images/Cocktail.jpg" alt="Cocktail">
+                    <h3>Cocktail</h3>
+                    <p>$3</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="contact-info">
+            <p>📍 Gaza, Palestine</p>
+            <p>📞 <a href="tel:+970590000000">+970 59 000 0000</a></p>
+            <p>✉️ <a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <div class="social">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+        </div>
+        <p>Yasmine Café. Open every day.</p>
+    </footer>
+
+</body>
+
+</html>
